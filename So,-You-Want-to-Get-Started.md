@@ -10,13 +10,13 @@ In the end, you'll be making little changes for a long time.  It's not going to 
 
 An important thing to remember about lich scripts is that almost all of them can be run on their own!  While ;crossing-training may run ;attunement as part of its training routine, you can run ;attunement on its own if you want to test its behavior.  So if you want to test shaping workorders, just run ;workorders shaping.  If you want to make sure your combat is set up alright you can just walk to a hunting area and start ;combat-trainer.  When you're done with a script, ;kill it, and you can start on other things.
 
-#Training Manager
+##Training Manager
 ;training-manager runs everything.  It alternates between training in town and hunting, and as a result uses just about every relevant script and every relevant setting.  It's probably a good idea to start smaller.
 
-#Combat Trainer
+##Combat Trainer
 ;combat-trainer fights.  It fights in the room you start it in, and it'll keep fighting until you kill it or something goes very wrong.  If you want to check to see if you're set up right for combat, go into a fairly safe hunting area and run ;combat-trainer.
 
-#Crossing Training
+##Crossing Training
 Despite the name, ;crossing-training will do town training in whatever town you have set as your hometown in your YAML. 
 
 
