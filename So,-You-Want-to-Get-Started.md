@@ -1,14 +1,23 @@
 ### Understanding Lich
 
-Lich is a system with many modular pieces.  It consists of many scripts that can be made to work together, or just used individually as needed. Many scripts use a file called a YAML to get information on your character's gear, settings, and hunting-information. There are many samples in your Lich profiles folder, and there are guides starting [HERE](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics%3A-Intro).  If you're comfortable with creating your own YAMLs, grab a sample from the profiles folder and get started, however it's highly advised that you start small and work on using individual scripts until you get the hang of it.  This will reduce the number of errors you run into and make learning the basics far easier.
+Note, this guide assumes you're somewhat familiar with DR -- well enough to play without the aid of a script.
 
-Perhaps you'll start by diving into ;training-manager or perhaps you set your sights more simply and you just want it to do a Thievery run with ;steal.  Or maybe you'll just add footwear: boots so ;go2 knows what shoes to remove when skating the ice road to Hibarnhvidar.
+Lich is a system that can help run and train your characters, and consists of many scripts that can be made to work together, or just used individually as they become needed. Many of these scripts use a file called a YAML to get information on your character's gear, settings, and hunting-information. If you're looking for samples to base your YAML off of, check in your Lich profiles folder, and also peruse the guides starting [HERE](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics%3A-Intro).  If you're comfortable with creating your own YAMLs, grab a sample from the profiles folder and get started, however it's highly advised that you start small and work on using individual scripts until you get the hang of it.  This will reduce the number of errors you run into and make learning the basics far easier.
 
-This document assumes a certain level of game knowledge. If you have questions pertaining to the game itself, please see [Elanthipedia](https://elanthipedia.play.net/Main_Page) and specifically the [new player guide](https://elanthipedia.play.net/Category:New_player_guides) for your chosen guild.
+In the end, you'll be making little changes for a long time.  It's not going to run exactly the way you want it to right away, but you should also start being able to accomplish things right now.  Perhaps you'll start by diving into ;training-manager or perhaps you set your sights more simply and you just want it to do a Thievery run with ;steal.  Or maybe you'll just add footwear: boots so ;go2 knows what shoes to remove when skating the ice road to Hibarnhvidar.  As long as you keep at it you'll get to where you want to be.
 
 ## The Big Scripts
 
-An important thing to remember about lich scripts is that almost all of them can be run on their own!  While ;crossing-training may run ;attunement as part of its training routine, you can run ;attunement on its own if you want to test its behavior.  So if you want to test shaping workorders, just run ;workorders shaping.  If you want to make sure your combat is set up alright you can just walk to a hunting area and start ;combat-trainer.
+An important thing to remember about lich scripts is that almost all of them can be run on their own!  While ;crossing-training may run ;attunement as part of its training routine, you can run ;attunement on its own if you want to test its behavior.  So if you want to test shaping workorders, just run ;workorders shaping.  If you want to make sure your combat is set up alright you can just walk to a hunting area and start ;combat-trainer.  When you're done with a script, ;kill it, and you can start on other things.
+
+#Training Manager
+;training-manager runs everything.  It alternates between training in town and hunting, and as a result uses just about every relevant script and every relevant setting.  It's probably a good idea to start smaller.
+
+#Combat Trainer
+;combat-trainer fights.  It fights in the room you start it in, and it'll keep fighting until you kill it or something goes very wrong.  If you want to check to see if you're set up right for combat, go into a fairly safe hunting area and run ;combat-trainer.
+
+#Crossing Training
+Despite the name, ;crossing-training will do town training in whatever town you have set as your hometown in your YAML. 
 
 
 
